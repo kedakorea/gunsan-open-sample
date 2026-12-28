@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# AI 검색·답변 서비스도 읽을 수 있게
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://kedakorea.github.io/gunsan-open-sample/sitemap.xml
